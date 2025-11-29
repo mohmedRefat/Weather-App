@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Weather App</title>
+
+    <!-- GOOGLE ICONS -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+  </head>
+
+  <body>
+    <main class="main-container">
+      <!-- INPUT -->
+      <header class="input-container">
+        <input type="text" class="city-input" placeholder="Search City" />
+        <button class="search-btn" title="Search">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button class="location-btn" title="Use Current Location">
+          <span class="material-symbols-outlined">my_location</span>
+        </button>
+      </header>
+
+      <!-- RECENT SEARCHES -->
+      <div class="recent-searches" style="display: none"></div>
+
+      <!-- LOADING -->
+      <section class="loading section-message" style="display: none">
+        <div class="loading-spinner"></div>
+        <div>
+          <h1>Loading...</h1>
+          <h4>Fetching weather data</h4>
+        </div>
+      </section>
+
+      <!-- WEATHER INFO -->
+      <section class="weather-info" style="display: none">
+        <!-- LOCATION -->
+        <div class="location-data-container">
+          <div class="location">
+            <span class="material-symbols-outlined">location_on</span>
+            <h4 class="country-txt">Egypt</h4>
+          </div>
+          <h5 class="country-data-txt regular-txt">Mon, 23 Nov</h5>
+        </div>
+
+        <!-- MAIN SUMMARY -->
+        <div class="weather-summary-container">
+          <img
+            src="assets/weather/clouds.svg"
+            alt=""
+            class="weather-summary-img"
+          />
+
+          <div class="weather-summary-info">
+            <h1 class="temp-text">21°C</h1>
+            <h3 class="condtion-txt">Clouds</h3>
+            <p class="feels-like-txt regular-txt">Feels like 20°C</p>
+          </div>
+        </div>
+
+        <!-- OTHER CONDITIONS -->
+        <div class="weather-conditions-container">
+          <div class="condtion-item">
+            <span class="material-symbols-outlined">water_drop</span>
+            <p class="regular-txt">
+              Humidity: <span class="humidity-txt regular-txt">60%</span>
+            </p>
+          </div>
+
+          <div class="condtion-item">
+            <span class="material-symbols-outlined">air</span>
+            <p class="regular-txt">
+              Wind: <span class="wind-value regular-txt">8 m/s</span>
+            </p>
+          </div>
+
+          <div class="condtion-item">
+            <span class="material-symbols-outlined">speed</span>
+            <p class="regular-txt">
+              Pressure: <span class="pressure-txt regular-txt">1012 hPa</span>
+            </p>
+          </div>
+
+          <div class="condtion-item">
+            <span class="material-symbols-outlined">wb_twilight</span>
+            <p class="regular-txt">
+              Sunrise: <span class="sunrise-txt regular-txt">6:30 AM</span>
+            </p>
+          </div>
+
+          <div class="condtion-item">
+            <span class="material-symbols-outlined">wb_twilight</span>
+            <p class="regular-txt">
+              Sunset: <span class="sunset-txt regular-txt">6:30 PM</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- 5-DAY FORECAST -->
+        <div class="forecast-section">
+          <h3 class="forecast-title">5-Day Forecast</h3>
+          <div class="forecast-container"></div>
+        </div>
+      </section>
+
+      <section class="search-city section-message">
+        <img src="assets/message/search-city.png" class="message-img" alt="" />
+        <div>
+          <h1>Search City</h1>
+          <h4>Find out the weather conditions of the city</h4>
+        </div>
+      </section>
+
+      <section class="not-found section-message" style="display: none">
+        <img src="assets/message/not-found.png" class="message-img" alt="" />
+        <div>
+          <h1>City Not Found</h1>
+          <h4>Please check the spelling and try again</h4>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
